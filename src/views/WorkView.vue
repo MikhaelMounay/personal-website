@@ -44,8 +44,9 @@
                 <div class="project-cards row g-5" v-motion-slide-visible-once-right v-motion-slide-right>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('UniGuideAI')">
-                            <h5 class="card-img-top name-tile color">UniGuide AI</h5>
+                            <img src="img/projects/uniguide-card.webp" alt="UniGuide AI assistant registering a student for a course" class="card-img-top" />
                             <div class="card-body">
+                                <h5 class="card-title">UniGuide AI</h5>
                                 <p class="card-text">
                                     A secure AI advising assistant where the model only proposes actions and a policy guard decides. Built in a team of 5 for the AI Security course.
                                     <span class="time">Fall 2026</span>
@@ -374,7 +375,7 @@
                             </div>
                         </div>
                         <div class="project-details" v-show="projectToView == 'UniGuideAI'">
-                            <div class="project-bg name-tile color">UniGuide AI</div>
+                            <img src="img/projects/uniguide-banner.webp" alt="UniGuide AI refusing to approve a waiver because only an advisor can" class="project-bg" />
                             <div class="row">
                                 <div class="col-lg-12">
                                     <div class="overview">
