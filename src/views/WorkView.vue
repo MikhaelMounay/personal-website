@@ -44,7 +44,7 @@
                 <div class="project-cards row g-5" v-motion-slide-visible-once-right v-motion-slide-right>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('UniGuideAI')">
-                            <img src="img/projects/uniguide-card.webp" alt="UniGuide AI assistant registering a student for a course" class="card-img-top" />
+                            <img src="img/projects/uniguide-card.webp" alt="UniGuide AI logo" class="card-img-top" />
                             <div class="card-body">
                                 <h5 class="card-title">UniGuide AI</h5>
                                 <p class="card-text">
@@ -56,7 +56,7 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('DataGovPipeline')">
-                            <img src="img/projects/data-gov-card.webp" alt="Data.gov Explorer organization analytics page" class="card-img-top screenshot" />
+                            <img src="img/projects/data-gov-card.webp" alt="Data.gov metadata pipeline cover, with loose records turning into table rows" class="card-img-top" />
                             <div class="card-body">
                                 <h5 class="card-title">Data.gov metadata pipeline</h5>
                                 <p class="card-text">
@@ -68,7 +68,7 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('DbIndexAdvisor')">
-                            <img src="img/projects/db-index-advisor-card.webp" alt="Charts comparing the greedy and dynamic programming results" class="card-img-top screenshot" />
+                            <img src="img/projects/db-index-advisor-card.webp" alt="db-index-advisor cover, with one path highlighted in an index tree" class="card-img-top" />
                             <div class="card-body">
                                 <h5 class="card-title">db-index-advisor</h5>
                                 <p class="card-text">
@@ -80,7 +80,7 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('FemTomas')">
-                            <img src="img/projects/femtomas-card.webp" alt="femTomas simulator running a program" class="card-img-top screenshot" />
+                            <img src="img/projects/femtomas-card.webp" alt="femTomas cover, with overlapping instructions on a processor chip" class="card-img-top" />
                             <div class="card-body">
                                 <h5 class="card-title">femTomas</h5>
                                 <p class="card-text">
@@ -92,7 +92,7 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('Ns3Simulations')">
-                            <img src="img/projects/ns3-card.webp" alt="Network topology with two failing links" class="card-img-top" />
+                            <img src="img/projects/ns3-card.webp" alt="ns-3 network simulations cover, with traffic routed around a failed link" class="card-img-top" />
                             <div class="card-body">
                                 <h5 class="card-title">ns-3 network simulations</h5>
                                 <p class="card-text">
@@ -104,7 +104,7 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('HuffmanFileZipper')">
-                            <img src="img/projects/huffman-card.webp" alt="Huffman File Zipper window" class="card-img-top" />
+                            <img src="img/projects/huffman-card.webp" alt="Huffman File Zipper app icon" class="card-img-top" />
                             <div class="card-body">
                                 <h5 class="card-title">Huffman file zipper</h5>
                                 <p class="card-text">
@@ -411,15 +411,6 @@
                                             A Python pipeline that crawls Data.gov dataset metadata, normalizes it into a relational model and stores it in MySQL.
                                         </p>
                                         <p class="text-center">
-                                            <a href="https://data-gov-metadata-pipeline.onrender.com/" target="_blank" rel="noopener" class="color"
-                                                >Visit Website
-                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                                                    <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
-                                                    <path
-                                                        d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
-                                                    /></svg
-                                            ></a>
-                                            &nbsp;&nbsp;&nbsp;
                                             <a href="https://github.com/MikhaelMounay/data-gov-metadata-pipeline" target="_blank" rel="noopener" class="color"
                                                 >GitHub Repository
                                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
@@ -1923,9 +1914,6 @@ p.visit-github {
             width: auto;
             object-fit: cover;
             transition: 0.2s;
-        }
-        .card-img-top.screenshot {
-            object-position: left top;
         }
         .card-img-top.name-tile {
             width: 100%;
