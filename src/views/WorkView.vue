@@ -2,69 +2,129 @@
     <section>
         <div class="container">
             <h1 class="display-3 section-title color">Projects</h1>
-            <div class="projects-container row g-0" v-motion-slide-right>
-                <div class="project col-lg-3 col-md-4 col-sm-6" @click="showProjectViewer('BetaLMS')">
-                    <!-- Math Circle -->
-                    <div class="project-thumb">
-                        <img src="https://i.ibb.co/s643Dgh/beta.png" />
+            <div class="project-cards top-projects row g-5" v-motion-slide-right>
+                <div class="col-lg-4 col-sm-6">
+                    <div class="card color" @click="showProjectViewer('Scorify')">
+                        <h5 class="card-img-top name-tile color">Scorify</h5>
+                        <div class="card-body">
+                            <p class="card-text">
+                                AUC Physics and Chemistry departments
+                                <span class="time">2026 to now</span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="view-project color">View<br />Project</div>
                 </div>
-                <div class="project col-lg-3 col-md-4 col-sm-6" @click="showProjectViewer('ACTTrainer')">
-                    <!-- ACT Trainer -->
-                    <div class="project-thumb">
-                        <img src="https://i.ibb.co/qNXfpCV/actt-logo.png" />
+                <div class="col-lg-4 col-sm-6">
+                    <div class="card color" @click="showProjectViewer('BetaLMS')">
+                        <img src="https://i.ibb.co/s643Dgh/beta.png" alt="Beta LMS" class="card-img-top" />
+                        <div class="card-body">
+                            <h5 class="card-title">Beta LMS</h5>
+                            <p class="card-text">
+                                <span class="time">2024 to now</span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="view-project color">View<br />Project</div>
                 </div>
-                <div class="project col-lg-3 col-md-4 col-sm-6" @click="showProjectViewer('YSJ')">
-                    <!-- YSJ -->
-                    <div class="project-thumb">
-                        <!-- <img src="https://picsum.photos/600/600" /> -->
-                        <img src="https://i.ibb.co/LvKK4yD/ysj-logo.png" />
+                <div class="col-lg-4 col-sm-6">
+                    <div class="card color" @click="showProjectViewer('Gio')">
+                        <h5 class="card-img-top name-tile color">Gio Specialty Coffee</h5>
+                        <div class="card-body">
+                            <p class="card-text">
+                                Freelance client project, Cairo
+                                <span class="time">Launching January 2027</span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="view-project color">View<br />Project</div>
-                </div>
-                <div class="project col-lg-3 col-md-4 col-sm-6" @click="showProjectViewer('STEMEgypt')">
-                    <!-- School Website -->
-                    <div class="project-thumb">
-                        <img src="https://i.ibb.co/GP0WdJ8/stemegypt-logo.png" />
-                    </div>
-                    <div class="view-project color">View<br />Project</div>
-                </div>
-                <div class="project col-lg-3 col-md-4 col-sm-6" @click="showProjectViewer('IYNA')">
-                    <!-- IYNA -->
-                    <div class="project-thumb">
-                        <img src="https://i.ibb.co/CbYFC0g/iyna-logo.png" />
-                    </div>
-                    <div class="view-project color">View<br />Project</div>
-                </div>
-                <div class="project col-lg-3 col-md-4 col-sm-6" @click="showProjectViewer('EnRevisions')">
-                    <!-- English Class Revisions Handouts/Website -->
-                    <div class="project-thumb">
-                        <img src="https://i.ibb.co/xL3qy28/enrevisions-logo.png" />
-                    </div>
-                    <div class="view-project color">View<br />Project</div>
-                </div>
-                <div class="project col-lg-3 col-md-4 col-sm-6" @click="showProjectViewer('MUNMaadi')">
-                    <!-- MUN Maadi -->
-                    <div class="project-thumb">
-                        <img src="https://i.ibb.co/G7S9jhQ/munmaadi-logo.png" />
-                    </div>
-                    <div class="view-project color">View<br />Project</div>
-                </div>
-                <div class="project col-lg-3 col-md-4 col-sm-6" @click="showProjectViewer('HackClub')">
-                    <!-- Hack Club -->
-                    <div class="project-thumb">
-                        <img src="https://i.ibb.co/y8CKCSP/hc-logo.png" />
-                    </div>
-                    <div class="view-project color">View<br />Project</div>
                 </div>
             </div>
             <div class="other-projects">
                 <p class="background-title">&</p>
-                <h1 class="display-5 section-title color">Other Works</h1>
-                <div class="row g-5" v-motion-slide-visible-once-right v-motion-slide-right>
+                <h1 class="display-5 section-title color">Engineering projects</h1>
+                <div class="project-cards row g-5" v-motion-slide-visible-once-right v-motion-slide-right>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="card color" @click="showProjectViewer('UniGuideAI')">
+                            <h5 class="card-img-top name-tile color">UniGuide AI</h5>
+                            <div class="card-body">
+                                <p class="card-text">
+                                    A secure AI advising assistant where the model only proposes actions and a policy guard decides. Built in a team of 5 for the AI Security course.
+                                    <span class="time">Fall 2026</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="card color" @click="showProjectViewer('DataGovPipeline')">
+                            <h5 class="card-img-top name-tile color">Data.gov metadata pipeline</h5>
+                            <div class="card-body">
+                                <p class="card-text">
+                                    A Python pipeline that crawls Data.gov dataset metadata, normalizes it into a relational model and stores it in MySQL.
+                                    <span class="time">2026</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="card color" @click="showProjectViewer('DbIndexAdvisor')">
+                            <h5 class="card-img-top name-tile color">db-index-advisor</h5>
+                            <div class="card-body">
+                                <p class="card-text">
+                                    A database index selection advisor that compares greedy and dynamic programming strategies, with a C++ core and a local web UI.
+                                    <span class="time">2026</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="card color" @click="showProjectViewer('FemTomas')">
+                            <h5 class="card-img-top name-tile color">femTomas</h5>
+                            <div class="card-body">
+                                <p class="card-text">
+                                    A Tomasulo's algorithm simulator for the RiSC-16 instruction set, built with TypeScript and React for the Computer Architecture course.
+                                    <span class="time">Fall 2025</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="card color" @click="showProjectViewer('Ns3Simulations')">
+                            <h5 class="card-img-top name-tile color">ns-3 network simulations</h5>
+                            <div class="card-body">
+                                <p class="card-text">
+                                    Five ns-3 simulations for the Computer Networks course, covering routing, failover and IPv4 fragmentation.
+                                    <span class="time">Fall 2026</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="card color" @click="showProjectViewer('HuffmanFileZipper')">
+                            <h5 class="card-img-top name-tile color">Huffman file zipper</h5>
+                            <div class="card-body">
+                                <p class="card-text">
+                                    A Qt and C++ desktop file archiver based on Huffman coding, built for the Applied Data Structures course.
+                                    <span class="time">Fall 2024</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="card color" @click="showProjectViewer('ClashOfClansTowerDefenseGame')">
+                            <img src="https://i.ibb.co/rsC0k6p/coctowerdefense-wide-logo.png" alt="Clash of Clans Tower Defense Game" class="card-img-top" />
+                            <div class="card-body">
+                                <h5 class="card-title">Clash of Clans Tower Defense Game</h5>
+                                <p class="card-text">
+                                    Fundamentals of Computing II, AUC
+                                    <span class="time">Spring 2024</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="earlier-work">
+                <h1 class="display-5 section-title color">Earlier work, 2020 to 2023</h1>
+                <p class="section-intro">Projects from my years at STEM High School for Boys in 6th of October.</p>
+                <div class="project-cards small-cards row g-3" v-motion-slide-visible-once-right>
                     <!-- <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('WebDevHandouts')">
                             <img src="https://i.ibb.co/d5gbzW7/webdev-logo.png" class="card-img-top" />
@@ -77,23 +137,88 @@
                             </div>
                         </div>
                     </div> -->
-                    <div class="col-lg-4 col-sm-6">
-                        <div class="card color" @click="showProjectViewer('ClashOfClansTowerDefenseGame')">
-                            <img src="https://i.ibb.co/rsC0k6p/coctowerdefense-wide-logo.png" class="card-img-top" />
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="card color" @click="showProjectViewer('ACTTrainer')">
+                            <img src="https://i.ibb.co/qNXfpCV/actt-logo.png" alt="ACT Trainer Platform" class="card-img-top" />
                             <div class="card-body">
-                                <h5 class="card-title">Clash of Clans Tower Defense Game</h5>
+                                <h6 class="card-title">ACT Trainer Platform</h6>
                                 <p class="card-text">
-                                    @AUC - CSCE1101 (CS2) Course
-                                    <span class="time">Spring 24</span>
+                                    <span class="time">22</span>
                                 </p>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-sm-6">
-                        <div class="card color" @click="showProjectViewer('SaltyMed')">
-                            <img src="https://i.ibb.co/0BQfHTv/saltymed-logo.png" class="card-img-top" />
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="card color" @click="showProjectViewer('YSJ')">
+                            <img src="https://i.ibb.co/LvKK4yD/ysj-logo.png" alt="Youth Science Journal" class="card-img-top" />
                             <div class="card-body">
-                                <h5 class="card-title">Salty Mediterranean</h5>
+                                <h6 class="card-title">Youth Science Journal</h6>
+                                <p class="card-text">
+                                    <span class="time">21/22</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="card color" @click="showProjectViewer('STEMEgypt')">
+                            <img src="https://i.ibb.co/GP0WdJ8/stemegypt-logo.png" alt="STEM Egypt Official Website" class="card-img-top" />
+                            <div class="card-body">
+                                <h6 class="card-title">STEM Egypt Official Website</h6>
+                                <p class="card-text">
+                                    <span class="time">21/22</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="card color" @click="showProjectViewer('IYNA')">
+                            <img src="https://i.ibb.co/CbYFC0g/iyna-logo.png" alt="IYNA October Chapter" class="card-img-top" />
+                            <div class="card-body">
+                                <h6 class="card-title">IYNA October Chapter</h6>
+                                <p class="card-text">
+                                    <span class="time">21/22</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="card color" @click="showProjectViewer('EnRevisions')">
+                            <img src="https://i.ibb.co/xL3qy28/enrevisions-logo.png" alt="English Class Revisions" class="card-img-top" />
+                            <div class="card-body">
+                                <h6 class="card-title">English Class Revisions</h6>
+                                <p class="card-text">
+                                    <span class="time">20/22</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="card color" @click="showProjectViewer('MUNMaadi')">
+                            <img src="https://i.ibb.co/G7S9jhQ/munmaadi-logo.png" alt="Maadi STEM Model United Nations" class="card-img-top" />
+                            <div class="card-body">
+                                <h6 class="card-title">Maadi STEM Model United Nations</h6>
+                                <p class="card-text">
+                                    <span class="time">21/22</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="card color" @click="showProjectViewer('HackClub')">
+                            <img src="https://i.ibb.co/y8CKCSP/hc-logo.png" alt="STEM Egypt Hack Club" class="card-img-top" />
+                            <div class="card-body">
+                                <h6 class="card-title">STEM Egypt Hack Club</h6>
+                                <p class="card-text">
+                                    <span class="time">20/22</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-6">
+                        <div class="card color" @click="showProjectViewer('SaltyMed')">
+                            <img src="https://i.ibb.co/0BQfHTv/saltymed-logo.png" alt="Salty Mediterranean" class="card-img-top" />
+                            <div class="card-body">
+                                <h6 class="card-title">Salty Mediterranean</h6>
                                 <p class="card-text">
                                     @STEM High School for Boys - 6th of October
                                     <span class="time">22/23</span>
@@ -101,11 +226,11 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-sm-6">
+                    <div class="col-lg-3 col-md-4 col-6">
                         <div class="card color" @click="showProjectViewer('GreenHesive')">
-                            <img src="https://i.ibb.co/gwpDcJM/greenhesive-logo.png" class="card-img-top" />
+                            <img src="https://i.ibb.co/gwpDcJM/greenhesive-logo.png" alt="Green-Hesive" class="card-img-top" />
                             <div class="card-body">
-                                <h5 class="card-title">Green-Hesive</h5>
+                                <h6 class="card-title">Green-Hesive</h6>
                                 <p class="card-text">
                                     @STEM High School for Boys - 6th of October
                                     <span class="time">22</span>
@@ -113,11 +238,11 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-sm-6">
+                    <div class="col-lg-3 col-md-4 col-6">
                         <div class="card color" @click="showProjectViewer('Revilky')">
-                            <img src="https://i.ibb.co/yW13zvS/revilky-logo.png" class="card-img-top" />
+                            <img src="https://i.ibb.co/yW13zvS/revilky-logo.png" alt="Revilky" class="card-img-top" />
                             <div class="card-body">
-                                <h5 class="card-title">Revilky</h5>
+                                <h6 class="card-title">Revilky</h6>
                                 <p class="card-text">
                                     @EO Dashboard Hackathon 2021 - NASA
                                     <span class="time">21</span>
@@ -125,11 +250,11 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-sm-6">
+                    <div class="col-lg-3 col-md-4 col-6">
                         <div class="card color" @click="showProjectViewer('Kilecy')">
-                            <img src="https://i.ibb.co/kHFhWxy/kilecy-logo.png" class="card-img-top" />
+                            <img src="https://i.ibb.co/kHFhWxy/kilecy-logo.png" alt="Kilecy" class="card-img-top" />
                             <div class="card-body">
-                                <h5 class="card-title">Kilecy</h5>
+                                <h6 class="card-title">Kilecy</h6>
                                 <p class="card-text">
                                     @TEXOS 2.0 Hackathon - IEEE HSB
                                     <span class="time">21</span>
@@ -137,24 +262,10 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-sm-6">
-                        <div class="card color fst-italic text-muted future">
-                            <!-- <img src="https://picsum.photos/600/600" class="card-img-top" /> -->
-                            <div class="card-body">
-                                <h5 class="card-title">"Never Count On Beginnings, The Game Hasn't Started Yet!"</h5>
-                                <p class="card-text">
-                                    <!-- <span class="DCollege"> -->
-                                    @My Dream College
-                                    <!-- </span> -->
-                                    <span class="time text-muted">Very Near Future</span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
                 </div>
             </div>
             <p class="visit-github">
-                Interested! Dive into my
+                Want to see more? Browse my
                 <a href="https://github.com/MikhaelMounay" target="_blank" class="color">
                     GitHub
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
@@ -162,18 +273,16 @@
                         <path
                             d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"
                         />
-                    </svg>
-                </a>
-                for more, or check out
-                <a href="https://drive.google.com/file/d/14LxPxswSg0fAXBuOG1pRO65rBF2coTh9/view?usp=sharing" target="_blank" class="color"
-                    >Professional Resume
+                    </svg></a
+                >, or find me on
+                <a href="https://www.linkedin.com/in/mikhaelmounay/" target="_blank" rel="noopener" class="color">
+                    LinkedIn
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                        <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                        <!--! Font Awesome Pro 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
                         <path
-                            d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
-                        />
-                    </svg>
-                </a>
+                            d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"
+                        /></svg></a
+                >.
             </p>
         </div>
         <!-- Project Viewer -->
@@ -189,6 +298,291 @@
                     <div class="modal-body">
                         <!-- <div class="loader" id="loader"><span class="color"></span></div> -->
                         <!-- <iframe id="project-viewer-frame"></iframe> -->
+                        <div class="project-details" v-show="projectToView == 'Scorify'">
+                            <div class="project-bg name-tile color">Scorify</div>
+                            <div class="row">
+                                <div class="col-lg-9">
+                                    <div class="overview">
+                                        <div class="logo no-image">
+                                            <p>Scorify<br /><span class="time">2026 to now</span></p>
+                                        </div>
+                                        <p class="px-5">
+                                            Scorify is a desktop grader for multiple-choice exams. It reads scanned bubble sheets, scores them and posts the grades to Canvas. AUC's Physics and Chemistry departments use it, and it can grade 100+ students in a single day. It is a team project led and owned by Dr. Alaa Mohyeldin, started in July 2025 with Marina Mikhael and Salma ElMarakby. I joined the team in January 2026.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="used-techs">
+                                        <p>Used Techs / Services</p>
+                                        <ol>
+                                            <li>
+                                                <a href="https://www.python.org/" target="_blank" rel="noopener" class="color">Python</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://flask.palletsprojects.com/" target="_blank" rel="noopener" class="color">Flask</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://opencv.org/" target="_blank" rel="noopener" class="color">OpenCV</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.sqlite.org/" target="_blank" rel="noopener" class="color">SQLite</a>
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details" v-show="projectToView == 'Gio'">
+                            <div class="project-bg name-tile color">Gio Specialty Coffee</div>
+                            <div class="row">
+                                <div class="col-lg-9">
+                                    <div class="overview">
+                                        <div class="logo no-image">
+                                            <p>Gio Specialty Coffee<br /><span class="time">Launching January 2027</span></p>
+                                        </div>
+                                        <p class="px-5">
+                                            A bilingual Arabic and English ordering site and staff admin for Gio Specialty Coffee in Cairo, with live orders, offers and a loyalty program. It runs on Azure with Docker Compose, Caddy and PostgreSQL, monitored with Prometheus, Loki and Grafana, and it has 196 automated API tests.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="used-techs">
+                                        <p>Used Techs / Services</p>
+                                        <ol>
+                                            <li>
+                                                <a href="https://nextjs.org/" target="_blank" rel="noopener" class="color">Next.js</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.postgresql.org/" target="_blank" rel="noopener" class="color">PostgreSQL</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.docker.com/" target="_blank" rel="noopener" class="color">Docker</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://azure.microsoft.com/" target="_blank" rel="noopener" class="color">Azure</a>
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details" v-show="projectToView == 'UniGuideAI'">
+                            <div class="project-bg name-tile color">UniGuide AI</div>
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="overview">
+                                        <div class="logo no-image">
+                                            <p>UniGuide AI<br /><span class="time">Fall 2026</span></p>
+                                        </div>
+                                        <p class="px-5">
+                                            A secure AI advising assistant where the model only proposes actions and a policy guard decides. Built in a team of 5 for the AI Security course.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details" v-show="projectToView == 'DataGovPipeline'">
+                            <div class="project-bg name-tile color">Data.gov metadata pipeline</div>
+                            <div class="row">
+                                <div class="col-lg-9">
+                                    <div class="overview">
+                                        <div class="logo no-image">
+                                            <p>Data.gov metadata pipeline<br /><span class="time">2026</span></p>
+                                        </div>
+                                        <p class="px-5">
+                                            A Python pipeline that crawls Data.gov dataset metadata, normalizes it into a relational model and stores it in MySQL.
+                                        </p>
+                                        <p class="text-center">
+                                            <a href="https://data-gov-metadata-pipeline.onrender.com/" target="_blank" rel="noopener" class="color"
+                                                >Visit Website
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                    <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                                    <path
+                                                        d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
+                                                    /></svg
+                                            ></a>
+                                            &nbsp;&nbsp;&nbsp;
+                                            <a href="https://github.com/MikhaelMounay/data-gov-metadata-pipeline" target="_blank" rel="noopener" class="color"
+                                                >GitHub Repository
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                    <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                                    <path
+                                                        d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
+                                                    /></svg
+                                            ></a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="used-techs">
+                                        <p>Used Techs / Services</p>
+                                        <ol>
+                                            <li>
+                                                <a href="https://www.python.org/" target="_blank" rel="noopener" class="color">Python</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.mysql.com/" target="_blank" rel="noopener" class="color">MySQL</a>
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details" v-show="projectToView == 'DbIndexAdvisor'">
+                            <div class="project-bg name-tile color">db-index-advisor</div>
+                            <div class="row">
+                                <div class="col-lg-9">
+                                    <div class="overview">
+                                        <div class="logo no-image">
+                                            <p>db-index-advisor<br /><span class="time">2026</span></p>
+                                        </div>
+                                        <p class="px-5">
+                                            A database index selection advisor that compares greedy and dynamic programming strategies, with a C++ core and a local web UI.
+                                        </p>
+                                        <p class="text-center">
+                                            <a href="https://github.com/MikhaelMounay/db-index-advisor" target="_blank" rel="noopener" class="color"
+                                                >GitHub Repository
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                    <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                                    <path
+                                                        d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
+                                                    /></svg
+                                            ></a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="used-techs">
+                                        <p>Used Techs / Services</p>
+                                        <ol>
+                                            <li>
+                                                <a href="https://cplusplus.com/" target="_blank" rel="noopener" class="color">C++</a>
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details" v-show="projectToView == 'FemTomas'">
+                            <div class="project-bg name-tile color">femTomas</div>
+                            <div class="row">
+                                <div class="col-lg-9">
+                                    <div class="overview">
+                                        <div class="logo no-image">
+                                            <p>femTomas<br /><span class="time">Fall 2025</span></p>
+                                        </div>
+                                        <p class="px-5">
+                                            A Tomasulo's algorithm simulator for the RiSC-16 instruction set, built with TypeScript and React for the Computer Architecture course.
+                                        </p>
+                                        <p class="text-center">
+                                            <a href="https://mikhaelmounay.github.io/femTomas/" target="_blank" rel="noopener" class="color"
+                                                >Visit Website
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                    <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                                    <path
+                                                        d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
+                                                    /></svg
+                                            ></a>
+                                            &nbsp;&nbsp;&nbsp;
+                                            <a href="https://github.com/MikhaelMounay/femTomas" target="_blank" rel="noopener" class="color"
+                                                >GitHub Repository
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                    <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                                    <path
+                                                        d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
+                                                    /></svg
+                                            ></a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="used-techs">
+                                        <p>Used Techs / Services</p>
+                                        <ol>
+                                            <li>
+                                                <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener" class="color">TypeScript</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://react.dev/" target="_blank" rel="noopener" class="color">React</a>
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details" v-show="projectToView == 'Ns3Simulations'">
+                            <div class="project-bg name-tile color">ns-3 network simulations</div>
+                            <div class="row">
+                                <div class="col-lg-9">
+                                    <div class="overview">
+                                        <div class="logo no-image">
+                                            <p>ns-3 network simulations<br /><span class="time">Fall 2026</span></p>
+                                        </div>
+                                        <p class="px-5">
+                                            Five ns-3 simulations for the Computer Networks course, covering routing, failover and IPv4 fragmentation.
+                                        </p>
+                                        <p class="text-center">
+                                            <a href="https://github.com/MikhaelMounay/ns3-network-simulations" target="_blank" rel="noopener" class="color"
+                                                >GitHub Repository
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                    <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                                    <path
+                                                        d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
+                                                    /></svg
+                                            ></a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="used-techs">
+                                        <p>Used Techs / Services</p>
+                                        <ol>
+                                            <li>
+                                                <a href="https://www.nsnam.org/" target="_blank" rel="noopener" class="color">ns-3</a>
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-details" v-show="projectToView == 'HuffmanFileZipper'">
+                            <div class="project-bg name-tile color">Huffman file zipper</div>
+                            <div class="row">
+                                <div class="col-lg-9">
+                                    <div class="overview">
+                                        <div class="logo no-image">
+                                            <p>Huffman file zipper<br /><span class="time">Fall 2024</span></p>
+                                        </div>
+                                        <p class="px-5">
+                                            A Qt and C++ desktop file archiver based on Huffman coding, built for the Applied Data Structures course.
+                                        </p>
+                                        <p class="text-center">
+                                            <a href="https://github.com/MikhaelMounay/huffman-file-zipper" target="_blank" rel="noopener" class="color"
+                                                >GitHub Repository
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                    <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                                    <path
+                                                        d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
+                                                    /></svg
+                                            ></a>
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-3">
+                                    <div class="used-techs">
+                                        <p>Used Techs / Services</p>
+                                        <ol>
+                                            <li>
+                                                <a href="https://www.qt.io/" target="_blank" rel="noopener" class="color">Qt</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://cplusplus.com/" target="_blank" rel="noopener" class="color">C++</a>
+                                            </li>
+                                        </ol>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                         <div class="project-details" v-show="projectToView == 'YSJ'">
                             <img src="https://i.ibb.co/ZV4fZcW/ysj-bg.png" alt="YSJ" class="project-bg" />
                             <div class="row">
@@ -1204,16 +1598,16 @@
                                     <div class="overview">
                                         <div class="logo">
                                             <img src="https://i.ibb.co/s643Dgh/beta.png" alt="Beta LMS" class="color" />
-                                            <p>Beta LMS Platform<br /><span class="time">24</span></p>
+                                            <p>Beta LMS Platform<br /><span class="time">2024 to now</span></p>
                                         </div>
                                         <p class="fst-italic px-5 text-center">
-                                            The secure LMS platform you need, including online lectures and offline access
-                                            availability, live sessions, protected PDF notes, and comprehensive assessments
-                                            with strict content and account protection.
+                                            Beta LMS is a content-protected learning platform with online lectures, offline access, live
+                                            sessions, protected PDF notes and full assessments. It is still in active use by
+                                            1,000+ students.
                                         </p>
                                         <p class="text-center">
-                                            <a href="https://dr-youssef-nagah.netlify.app/" target="_blank" class="color"
-                                                >Example Instance
+                                            <a href="https://beta-lms-demo.beta-lms.com/" target="_blank" rel="noopener" class="color"
+                                                >Live demo
                                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                                     <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
                                                     <path
@@ -1222,10 +1616,11 @@
                                             ></a>
                                             &nbsp;&nbsp;&nbsp;
                                             <a
-                                                href="https://github.com/MikhaelMounay/dr-youssef-nagah-landing"
+                                                href="https://github.com/MikhaelMounay/beta-lms-landing"
                                                 target="_blank"
+                                                rel="noopener"
                                                 class="color"
-                                                >Example Instance GitHub Repo
+                                                >Landing page code
                                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                                     <!--! Font Awesome Pro 6.1.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
                                                     <path
@@ -1233,8 +1628,8 @@
                                                     /></svg
                                             ></a>
                                             &nbsp;&nbsp;&nbsp;
-                                            <RouterLink to="/contact" target="_blank" class="color"
-                                                >Contact fot Source Code
+                                            <RouterLink to="/contact" class="color" @click="hideProjectViewer"
+                                                >Ask me about the source code
                                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                                     <path
                                                         d="M280 80C266.7 80 256 69.25 256 56C256 42.75 266.7 32 280 32H424C437.3 32 448 42.75 448 56V200C448 213.3 437.3 224 424 224C410.7 224 400 213.3 400 200V113.9L200.1 312.1C191.6 322.3 176.4 322.3 167 312.1C157.7 303.6 157.7 288.4 167 279L366.1 80H280zM0 120C0 89.07 25.07 64 56 64H168C181.3 64 192 74.75 192 88C192 101.3 181.3 112 168 112H56C51.58 112 48 115.6 48 120V424C48 428.4 51.58 432 56 432H360C364.4 432 368 428.4 368 424V312C368 298.7 378.7 288 392 288C405.3 288 416 298.7 416 312V424C416 454.9 390.9 480 360 480H56C25.07 480 0 454.9 0 424V120z"
@@ -1247,6 +1642,18 @@
                                     <div class="used-techs">
                                         <p>Used Techs / Services</p>
                                         <ol>
+                                            <li>
+                                                <a href="https://dotnet.microsoft.com/" target="_blank" rel="noopener" class="color">.NET (C#)</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://nuxt.com/" target="_blank" rel="noopener" class="color">Nuxt.js</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://go.dev/" target="_blank" rel="noopener" class="color">Go</a>
+                                            </li>
+                                            <li>
+                                                <a href="https://azure.microsoft.com/" target="_blank" rel="noopener" class="color">Azure</a>
+                                            </li>
                                             <li>
                                                 <a href="https://www.electronjs.org/" target="_blank" class="color"
                                                     >Electron</a
@@ -1305,7 +1712,7 @@
                                                 alt="Beta LMS"
                                                 class="color"
                                             />
-                                            <p>Clash of Clans Tower Defense Game<br /><span class="time">Spring 24</span></p>
+                                            <p>Clash of Clans Tower Defense Game<br /><span class="time">Spring 2024</span></p>
                                         </div>
                                         <p class="fst-italic px-5 text-center">
                                             A Qt-based desktop clone for the popular mobile game Clash of Clans by Supercell.
@@ -1463,57 +1870,76 @@ p.visit-github {
     }
 }
 
-.projects-container {
-    margin-top: 4rem;
-    .project {
-        aspect-ratio: 1.5;
-        text-align: center;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        position: relative;
+.name-tile {
+    @include generateColorsLighten("color", 10);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 1rem;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.75rem;
+    overflow-wrap: anywhere;
+    background-color: darken($color: $main-bg-color, $amount: 6);
+}
+
+.top-projects {
+    margin-top: 0;
+}
+
+.project-cards {
+    .card {
         cursor: pointer;
+        border: 2px solid;
+        // border-color: $my-red-color;
+        @include generateColorsDarken("border-color", 5);
+        background-color: darken($color: $main-bg-color, $amount: 3);
+        text-align: center;
+        color: whitesmoke;
         transition: 0.2s;
-        div {
-            transition: 0.3s;
-            overflow: hidden;
+        height: 100%;
+        overflow-wrap: anywhere;
+        .card-img-top {
+            height: 250px;
+            width: auto;
+            object-fit: cover;
+            transition: 0.2s;
         }
-        .project-thumb {
+        .card-img-top.name-tile {
             width: 100%;
-            height: 100%;
-            img {
-                width: 100%;
-                transition: 0.3s;
-                margin-top: -15%;
-            }
-        }
-        .view-project {
-            @include generateColorsLighten("background-color", 10);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            width: 90px;
-            height: 90px;
-            color: black;
-            font-weight: 300;
-            font-size: 0.8rem;
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translatex(-50%) translateY(-50%);
-            opacity: 0;
         }
         &:hover {
-            div {
-                filter: grayscale(75%);
-                img {
-                    transform: scale(1.1);
+            color: white;
+            .card-img-top {
+                filter: contrast(120%);
+            }
+        }
+        .card-body {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-direction: column;
+            .card-text {
+                font-size: 0.9em;
+                .time {
+                    display: block;
+                    color: rgb(200, 200, 200);
+                    font-size: 0.85em;
+                    margin-top: 0.5rem;
                 }
             }
-            .view-project {
-                opacity: 1;
-                filter: grayscale(0%);
+        }
+    }
+    &.small-cards {
+        .card {
+            .card-img-top {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 1.5;
+            }
+            .card-body {
+                padding: 0.75rem 0.5rem;
             }
         }
     }
@@ -1535,68 +1961,14 @@ p.visit-github {
     }
     .row {
         margin-top: -0.5rem;
-        .card {
-            cursor: pointer;
-            border: 2px solid;
-            // border-color: $my-red-color;
-            @include generateColorsDarken("border-color", 5);
-            background-color: darken($color: $main-bg-color, $amount: 3);
-            text-align: center;
-            color: whitesmoke;
-            transition: 0.2s;
-            height: 100%;
-            .card-img-top {
-                height: 250px;
-                width: auto;
-                object-fit: cover;
-                transition: 0.2s;
-            }
-            &:hover {
-                color: white;
-                .card-img-top {
-                    filter: contrast(120%);
-                }
-            }
-            .card-body {
-                display: flex;
-                align-items: center;
-                justify-content: space-evenly;
-                flex-direction: column;
-                .card-text {
-                    font-size: 0.9em;
-                    .time {
-                        display: block;
-                        color: rgb(200, 200, 200);
-                        font-size: 0.85em;
-                        margin-top: 0.5rem;
-                    }
-                    .DCollege {
-                        position: relative;
-                        &:hover {
-                            text-decoration: line-through;
-                        }
-                        &:hover::after {
-                            content: "Davidson College";
-                            height: fit-content;
-                            width: fit-content;
-                            min-width: 100%;
-                            white-space: pre;
-                            // background-color: red;
-                            position: absolute;
-                            top: -110%;
-                            right: -5px;
-                            padding-bottom: 2px;
-                            text-align: center;
-                            color: rgb(178, 178, 178);
-                            font-weight: bold;
-                        }
-                    }
-                }
-            }
-        }
-        .future {
-            cursor: auto;
-        }
+    }
+}
+
+.earlier-work {
+    margin-top: 7rem;
+    p.section-intro {
+        color: rgba(255, 255, 255, 0.75);
+        margin-bottom: 2rem;
     }
 }
 
@@ -1708,6 +2080,17 @@ p.visit-github {
                             }
                         }
                     }
+                    .overview .logo.no-image {
+                        margin-top: 0;
+                        p {
+                            margin-top: 0;
+                            margin-left: 3rem;
+                        }
+                    }
+                    .project-bg.name-tile {
+                        height: 200px;
+                        font-size: 2.5rem;
+                    }
                     .used-techs {
                         border-left: 2px solid #eee;
                         padding-left: 1rem;
@@ -1735,16 +2118,12 @@ p.visit-github {
 }
 
 @media (max-width: 991.98px) {
-    .projects-container {
-        padding-left: 2rem;
-        padding-right: 2rem;
-        margin-top: 2rem;
+    .top-projects,
+    .other-projects > .row {
+        padding-left: 1rem;
+        padding-right: 1rem;
     }
     .other-projects {
-        & > .row {
-            padding-left: 1rem;
-            padding-right: 1rem;
-        }
         p.background-title {
             right: -60px;
         }

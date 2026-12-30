@@ -5,18 +5,63 @@
             <div class="row mt-5 ms-2">
                 <div class="col-lg-8">
                     <p>
-                        Since I have started my journey as a 13-year-old boy, I have learnt various technologies in WEB and
-                        software development.
+                        I started programming at 13 with HTML and CSS. Today I build full-stack web platforms, desktop
+                        tools and ERP customizations, with a focus on security and on solving real business problems.
                     </p>
-                    <p>
-                        So far, I can build successful responsive websites that are fast, easy to use and maintain. My main
-                        area of expertise is front-end development, HTML, CSS, JS, building web apps, animations, and coding
-                        interactive layouts. That doesn't mean that I have no experience in multiple other fields :).
-                    </p>
+                    <p>Below are the roles I have held, followed by the technologies I picked up each year.</p>
                     <!-- <p>
             Think we can work together ? Don't hesistate to
             <router-link to="/contact">contact me</router-link>.
           </p> -->
+                </div>
+            </div>
+            <div class="experience mt-5 ms-2">
+                <h4 class="experience-title mb-4">Experience</h4>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">IT Junior Development Officer, Corona Food Industries</h5>
+                                <p class="card-text">
+                                    I build Dynamics 365 Finance and Operations reports and customizations in X++ and SSRS for Finance and Procurement, and I helped start the company's in-house software development track. I also built a Python agent that syncs branch attendance data into Azure SQL for the new HR system.
+                                </p>
+                                <small class="card-date">Part-time, Oct 2026 to present, after an IT internship Jul to Sep 2026</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Undergraduate Teaching Assistant, AUC</h5>
+                                <p class="card-text">
+                                    I support 60+ students a semester in Fundamentals of Computing I and II, Computer Architecture and the Computer Architecture Lab.
+                                </p>
+                                <small class="card-date">Sep 2025 to present</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Part-time Web Developer, ASIC Hub, AUC</h5>
+                                <p class="card-text">
+                                    I built and deployed a Next.js and Supabase platform with a community forum for AUC's grant-backed ASIC initiative.
+                                </p>
+                                <small class="card-date">Mar to Aug 2026</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Part-time Software Developer, Crystal Soft ERP Solutions</h5>
+                                <p class="card-text">
+                                    I led the redesign of the ERP web app's front end, which cut module development and maintenance time by 75%, and built a React component library used across 300+ modules.
+                                </p>
+                                <small class="card-date">Feb to Aug 2024</small>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div class="timeline color mt-5">
@@ -409,8 +454,8 @@
                                 <div class="card-body">
                                     <h4 class="card-title">Express</h4>
                                     <p class="card-text">
-                                        Started diving deeper into backend web servers & DBs. First used it in CS1101 (CS 2)
-                                        course project @ AUC.
+                                        Started diving deeper into backend web servers & DBs. First used it in my
+                                        Fundamentals of Computing II course project at AUC.
                                     </p>
                                 </div>
                             </div>
@@ -430,8 +475,8 @@
                                 <div class="card-body">
                                     <h4 class="card-title">PostgreSQL</h4>
                                     <p class="card-text">
-                                        Started diving deeper into backend web servers & DBs. First used it in CS1101 (CS 2)
-                                        course project @ AUC.
+                                        Started diving deeper into backend web servers & DBs. First used it in my
+                                        Fundamentals of Computing II course project at AUC.
                                     </p>
                                 </div>
                             </div>
@@ -451,7 +496,7 @@
                                 <div class="card-body">
                                     <h4 class="card-title">Qt</h4>
                                     <p class="card-text">
-                                        Learnt it in my CS1101 (CS 2) course @ AUC. Used it mainly to build the
+                                        Learnt it in Fundamentals of Computing II at AUC. Used it mainly to build the
                                         <strong>Clash Of Clans Tower Defense game (2024)</strong> client for the course
                                         project.
                                     </p>
@@ -514,8 +559,95 @@
                                 <div class="card-body">
                                     <h4 class="card-title">Go</h4>
                                     <p class="card-text">
-                                        Currently learning it alongside GoFiber to build a more performant and comprehensive
-                                        backend for the Beta LMS project.
+                                        Used it with GoFiber to build the video and PDF processing service behind Beta LMS.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="year" data-year="2025" v-motion-slide-visible-once-right>
+                    <div class="row g-4">
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="card-img-top">
+                                    <div class="icon-container">
+                                        <span class="text-badge color">C#</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">C# and .NET</h4>
+                                    <p class="card-text">
+                                        Used them to build the Beta LMS backend that serves 1,000+ students.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="year" data-year="2026" v-motion-slide-visible-once-right>
+                    <div class="row g-4">
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="card-img-top">
+                                    <div class="icon-container">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="color">
+                                            <!--! Font Awesome Pro 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                            <path
+                                                d="M439.8 200.5c-7.7-30.9-22.3-54.2-53.4-54.2h-40.1v47.4c0 36.8-31.2 67.8-66.8 67.8H172.7c-29.2 0-53.4 25-53.4 54.3v101.8c0 29 25.2 46 53.4 54.3 33.8 9.9 66.3 11.7 106.8 0 26.9-7.8 53.4-23.5 53.4-54.3v-40.7H226.2v-13.6h160.2c31.1 0 42.6-21.7 53.4-54.2 11.2-33.5 10.7-65.7 0-108.6zM286.2 404c11.1 0 20.1 9.1 20.1 20.3 0 11.3-9 20.4-20.1 20.4-11 0-20.1-9.2-20.1-20.4.1-11.3 9.1-20.3 20.1-20.3zM167.8 248.1h106.8c29.7 0 53.4-24.5 53.4-54.3V91.9c0-29-24.4-50.7-53.4-55.6-35.8-5.9-74.7-5.6-106.8.1-45.2 8-53.4 24.7-53.4 55.6v40.7h106.9v13.6h-147c-31.1 0-58.3 18.7-66.8 54.2-9.8 40.7-10.2 66.1 0 108.6 7.6 31.6 25.7 54.2 56.8 54.2H101v-48.8c0-35.3 30.5-66.4 66.8-66.4zm-6.7-142.6c-11.1 0-20.1-9.1-20.1-20.3.1-11.3 9-20.4 20.1-20.4 11 0 20.1 9.2 20.1 20.4s-9 20.3-20.1 20.3z"
+                                            />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Python, Flask and OpenCV</h4>
+                                    <p class="card-text">
+                                        The stack behind Scorify, the exam grader used by AUC's Physics and Chemistry departments. I joined its team in January 2026.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="card-img-top">
+                                    <div class="icon-container">
+                                        <span class="text-badge color">D365</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Dynamics 365 F&O (X++ and SSRS)</h4>
+                                    <p class="card-text">
+                                        Picked it up at Corona Food Industries to build custom reports and extensions for Finance and Procurement.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="card-img-top">
+                                    <div class="icon-container">
+                                        <span class="text-badge color">Next</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Next.js and Supabase</h4>
+                                    <p class="card-text">
+                                        Used them for the ASIC Hub platform at AUC and for the Gio Specialty Coffee ordering platform.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="card">
+                                <div class="card-img-top">
+                                    <div class="icon-container">
+                                        <span class="text-badge color">Azure</span>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h4 class="card-title">Docker, Azure and Linux</h4>
+                                    <p class="card-text">
+                                        I run full stacks on Azure virtual machines with Docker Compose, Caddy and PostgreSQL, monitored with Prometheus and Grafana.
                                     </p>
                                 </div>
                             </div>
@@ -531,11 +663,6 @@
 export default {
     name: "SkillsView",
     props: ["themeColor"],
-    data() {
-        return {
-            current_year: new Date().getMonth() < 6 ? new Date().getFullYear() : new Date().getFullYear() + 1,
-        };
-    },
     mounted() {
         Array.from(document.getElementsByClassName("color")).forEach((element) => {
             element.classList.add(this.themeColor);
@@ -617,74 +744,93 @@ export default {
             border: 2px solid darken($color: $main-bg-color, $amount: 5);
             background-color: #ffffff;
         }
-        .card {
-            background: lighten($color: $main-bg-color, $amount: 5);
-            border: 3px solid darken($color: $main-bg-color, $amount: 5);
-            padding: 1rem;
-            width: 100%;
-            height: 100%;
-            .card-img-top {
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                flex-direction: column;
-                height: 100px;
-                .icon-container {
-                    width: fit-content;
-                    background-color: white;
-                    padding: 0.75rem;
-                    border-radius: 50%;
-                    box-shadow: 5px 5px 3px 0px darken($color: $main-bg-color, $amount: 5);
-                    transition: 0.2s;
-                    &:hover {
-                        box-shadow: 7px 7px 3px 0px darken($color: $main-bg-color, $amount: 5);
-                        transform: scale(1.05);
-                    }
-                    svg {
-                        padding: 2px;
+    }
+}
+
+.timeline .year,
+.experience {
+    .card {
+        background: lighten($color: $main-bg-color, $amount: 5);
+        border: 3px solid darken($color: $main-bg-color, $amount: 5);
+        padding: 1rem;
+        width: 100%;
+        height: 100%;
+        .card-img-top {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            height: 100px;
+            .icon-container {
+                width: fit-content;
+                background-color: white;
+                padding: 0.75rem;
+                border-radius: 50%;
+                box-shadow: 5px 5px 3px 0px darken($color: $main-bg-color, $amount: 5);
+                transition: 0.2s;
+                &:hover {
+                    box-shadow: 7px 7px 3px 0px darken($color: $main-bg-color, $amount: 5);
+                    transform: scale(1.05);
+                }
+                .text-badge {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 50px;
+                    height: 50px;
+                    font-weight: bold;
+                    @include generateColors("color");
+                }
+                svg {
+                    padding: 2px;
+                    @include generateColors("fill");
+                    // fill: $my-red-color;
+                    width: 50px;
+                    height: 50px;
+                    path {
                         @include generateColors("fill");
                         // fill: $my-red-color;
-                        width: 50px;
-                        height: 50px;
-                        path {
-                            @include generateColors("fill");
-                            // fill: $my-red-color;
-                        }
-                        rect {
-                            @include generateColors("fill");
-                            // fill: $my-red-color;
-                        }
-                        &.vue-logo {
-                            g g:nth-child(2) path {
-                                @include generateColorsLighten("fill", 20);
-                                // fill: lighten($color: $my-red-color, $amount: 20);
-                            }
-                        }
-                        &.cpp-logo {
-                            path:nth-child(1) {
-                                @include generateColorsLighten("fill", 7);
-                            }
-                            path:nth-child(2) {
-                                @include generateColors("fill");
-                            }
-                            path:nth-child(3) {
-                                @include generateColorsLighten("fill", 15);
-                            }
+                    }
+                    rect {
+                        @include generateColors("fill");
+                        // fill: $my-red-color;
+                    }
+                    &.vue-logo {
+                        g g:nth-child(2) path {
+                            @include generateColorsLighten("fill", 20);
+                            // fill: lighten($color: $my-red-color, $amount: 20);
                         }
                     }
-                }
-            }
-            .card-body {
-                text-align: center;
-                display: flex;
-                flex-direction: column;
-                justify-content: space-evenly;
-                .card-text {
-                    font-size: 0.9rem;
-                    color: rgba(255, 255, 255, 0.7);
+                    &.cpp-logo {
+                        path:nth-child(1) {
+                            @include generateColorsLighten("fill", 7);
+                        }
+                        path:nth-child(2) {
+                            @include generateColors("fill");
+                        }
+                        path:nth-child(3) {
+                            @include generateColorsLighten("fill", 15);
+                        }
+                    }
                 }
             }
         }
+        .card-body {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            .card-text {
+                font-size: 0.9rem;
+                color: rgba(255, 255, 255, 0.7);
+            }
+        }
+    }
+}
+
+.experience {
+    .card-date {
+        color: rgba(255, 255, 255, 0.5);
     }
 }
 

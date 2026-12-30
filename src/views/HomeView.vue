@@ -14,9 +14,13 @@
                 >&nbsp;</span
               >
             </h2>
-            <!-- <router-link to="/contact" class="btn color"
-              >Contact me</router-link
-            > -->
+            <p class="tagline">I build software people use every day.</p>
+            <div class="cta-buttons">
+              <router-link to="/work" class="btn color">See my work</router-link>
+              <router-link to="/contact" class="btn color"
+                >Get in touch</router-link
+              >
+            </div>
             <p class="life-quote" v-motion-pop :delay="1500">
               Our life has no script. There will always be a choice.
             </p>
@@ -53,7 +57,12 @@ export default {
     return {
       typeValue: "",
       typeStatus: false,
-      typeArray: ["SOFTWARE DEVELOPER", "AUCian", "STEMer", "ESPORTS LOVER"],
+      typeArray: [
+        "AUC COMPUTER ENGINEER",
+        "CYBERSECURITY",
+        "BUSINESS MINOR",
+        "SOFTWARE ENGINEER",
+      ],
       typingSpeed: 100,
       erasingSpeed: 100,
       newTextDelay: 1000,
@@ -159,11 +168,21 @@ export default {
       width: 200px;
       height: 50px;
       line-height: 2;
-      margin-top: 5rem;
       &:hover {
         @include generateColors("background-color");
         // background-color: $my-red-color;
       }
+    }
+    .tagline {
+      margin-top: 1.5rem;
+      margin-bottom: 0;
+      font-size: 1.2rem;
+    }
+    .cta-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.5rem;
     }
     .life-quote {
       width: fit-content;

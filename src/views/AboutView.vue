@@ -5,15 +5,15 @@
             <div class="row g-5 mt-1">
                 <div class="col-lg-5 left-side">
                     <p class="about-text">
-                        I'm an,
-                        <span class="keyword">AUCian</span> & <span class="keyword">ex-STEMer</span> software developer based
-                        in Egypt. I have an enthusiastic passion for computer science. I found it at the age of 13, and I will
-                        follow it till I RIP :). I've been working on my own to grow this passion, and I'm currently
-                        continuing this work studying <span class="keyword">Computer Engineering</span> @
-                        <!-- <span class="DCollege"> -->
-                        the American University in Cairo.
-                        <!-- </span> -->
-                        I love Hip-Hop Music as well as E-Sports. Also, I'm a big Marvel fan, especially <em>Spidey</em>.
+                        I'm Mikhael Khalil, a <span class="keyword">Computer Engineering</span> student at the American
+                        University in Cairo, specializing in <span class="keyword">Cybersecurity</span> with a minor in
+                        <span class="keyword">Business Administration</span>. I work part-time as an IT Junior Development
+                        Officer at <span class="keyword">Corona Food Industries</span>, where I turn what teams like Finance
+                        and Procurement need into Dynamics 365 Finance and Operations reports and customizations. My business
+                        minor is a big part of why this works, because it helps me understand the problem before I write the
+                        code. I also teach as an undergraduate TA, supporting 60+ students a semester in Fundamentals of
+                        Computing and Computer Architecture. Away from the keyboard I love hip-hop, e-sports and Marvel,
+                        especially Spidey.
                     </p>
                     <svg
                         class="spider-web"
@@ -229,29 +229,6 @@ export default {
         .keyword {
             font-weight: 900;
             font-style: italic;
-        }
-        .DCollege {
-            position: relative;
-            &:hover {
-                text-decoration: line-through;
-            }
-            &:hover::after {
-                content: "Davidson College";
-                height: fit-content;
-                width: fit-content;
-                min-width: 100%;
-                white-space: pre;
-                // background-color: red;
-                position: absolute;
-                bottom: -110%;
-                left: 0;
-                padding-top: 2px;
-                text-align: center;
-                color: rgb(214, 214, 214);
-                font-weight: 900;
-                font-size: 0.85em;
-                font-style: italic;
-            }
         }
         & ~ .spider-web {
             position: absolute;

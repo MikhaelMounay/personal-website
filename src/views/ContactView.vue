@@ -212,7 +212,7 @@ export default {
           })
           .fail(function () {
             alert(
-              "I'm very sorry! An error occurred! Please try again later. You can use one of the platforms below instread to contact me directly."
+              "I'm very sorry! An error occurred! Please try again later. You can use one of the platforms below instead to contact me directly."
             );
           });
       }
