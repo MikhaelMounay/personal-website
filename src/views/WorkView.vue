@@ -5,8 +5,9 @@
             <div class="project-cards top-projects row g-5" v-motion-slide-right>
                 <div class="col-lg-4 col-sm-6">
                     <div class="card color" @click="showProjectViewer('Scorify')">
-                        <h5 class="card-img-top name-tile color">Scorify</h5>
+                        <img src="img/projects/scorify-card.webp" alt="Scorify logo" class="card-img-top" />
                         <div class="card-body">
+                            <h5 class="card-title">Scorify</h5>
                             <p class="card-text">
                                 AUC Physics and Chemistry departments
                                 <span class="time">2026 to now</span>
@@ -54,8 +55,9 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('DataGovPipeline')">
-                            <h5 class="card-img-top name-tile color">Data.gov metadata pipeline</h5>
+                            <img src="img/projects/data-gov-card.webp" alt="Data.gov Explorer organization analytics page" class="card-img-top screenshot" />
                             <div class="card-body">
+                                <h5 class="card-title">Data.gov metadata pipeline</h5>
                                 <p class="card-text">
                                     A Python pipeline that crawls Data.gov dataset metadata, normalizes it into a relational model and stores it in MySQL.
                                     <span class="time">2026</span>
@@ -65,8 +67,9 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('DbIndexAdvisor')">
-                            <h5 class="card-img-top name-tile color">db-index-advisor</h5>
+                            <img src="img/projects/db-index-advisor-card.webp" alt="Charts comparing the greedy and dynamic programming results" class="card-img-top screenshot" />
                             <div class="card-body">
+                                <h5 class="card-title">db-index-advisor</h5>
                                 <p class="card-text">
                                     A database index selection advisor that compares greedy and dynamic programming strategies, with a C++ core and a local web UI.
                                     <span class="time">2026</span>
@@ -76,8 +79,9 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('FemTomas')">
-                            <h5 class="card-img-top name-tile color">femTomas</h5>
+                            <img src="img/projects/femtomas-card.webp" alt="femTomas simulator running a program" class="card-img-top screenshot" />
                             <div class="card-body">
+                                <h5 class="card-title">femTomas</h5>
                                 <p class="card-text">
                                     A Tomasulo's algorithm simulator for the RiSC-16 instruction set, built with TypeScript and React for the Computer Architecture course.
                                     <span class="time">Fall 2025</span>
@@ -87,8 +91,9 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('Ns3Simulations')">
-                            <h5 class="card-img-top name-tile color">ns-3 network simulations</h5>
+                            <img src="img/projects/ns3-card.webp" alt="Network topology with two failing links" class="card-img-top" />
                             <div class="card-body">
+                                <h5 class="card-title">ns-3 network simulations</h5>
                                 <p class="card-text">
                                     Five ns-3 simulations for the Computer Networks course, covering routing, failover and IPv4 fragmentation.
                                     <span class="time">Fall 2026</span>
@@ -98,8 +103,9 @@
                     </div>
                     <div class="col-lg-4 col-sm-6">
                         <div class="card color" @click="showProjectViewer('HuffmanFileZipper')">
-                            <h5 class="card-img-top name-tile color">Huffman file zipper</h5>
+                            <img src="img/projects/huffman-card.webp" alt="Huffman File Zipper window" class="card-img-top" />
                             <div class="card-body">
+                                <h5 class="card-title">Huffman file zipper</h5>
                                 <p class="card-text">
                                     A Qt and C++ desktop file archiver based on Huffman coding, built for the Applied Data Structures course.
                                     <span class="time">Fall 2024</span>
@@ -299,11 +305,12 @@
                         <!-- <div class="loader" id="loader"><span class="color"></span></div> -->
                         <!-- <iframe id="project-viewer-frame"></iframe> -->
                         <div class="project-details" v-show="projectToView == 'Scorify'">
-                            <div class="project-bg name-tile color">Scorify</div>
+                            <img src="img/projects/scorify-banner.webp" alt="Scorify screen for marking where the bubbles are on an answer sheet" class="project-bg" />
                             <div class="row">
                                 <div class="col-lg-9">
                                     <div class="overview">
-                                        <div class="logo no-image">
+                                        <div class="logo">
+                                            <img src="img/projects/scorify-logo.webp" alt="Scorify" class="color" />
                                             <p>Scorify<br /><span class="time">2026 to now</span></p>
                                         </div>
                                         <p class="px-5">
@@ -382,7 +389,7 @@
                             </div>
                         </div>
                         <div class="project-details" v-show="projectToView == 'DataGovPipeline'">
-                            <div class="project-bg name-tile color">Data.gov metadata pipeline</div>
+                            <img src="img/projects/data-gov-banner.webp" alt="Data.gov Explorer organization analytics page" class="project-bg" />
                             <div class="row">
                                 <div class="col-lg-9">
                                     <div class="overview">
@@ -429,7 +436,7 @@
                             </div>
                         </div>
                         <div class="project-details" v-show="projectToView == 'DbIndexAdvisor'">
-                            <div class="project-bg name-tile color">db-index-advisor</div>
+                            <img src="img/projects/db-index-advisor-banner.webp" alt="Database Index Selection Advisor web page" class="project-bg" />
                             <div class="row">
                                 <div class="col-lg-9">
                                     <div class="overview">
@@ -464,7 +471,7 @@
                             </div>
                         </div>
                         <div class="project-details" v-show="projectToView == 'FemTomas'">
-                            <div class="project-bg name-tile color">femTomas</div>
+                            <img src="img/projects/femtomas-banner.webp" alt="femTomas instruction table and reorder buffer" class="project-bg" />
                             <div class="row">
                                 <div class="col-lg-9">
                                     <div class="overview">
@@ -511,7 +518,7 @@
                             </div>
                         </div>
                         <div class="project-details" v-show="projectToView == 'Ns3Simulations'">
-                            <div class="project-bg name-tile color">ns-3 network simulations</div>
+                            <img src="img/projects/ns3-banner.webp" alt="Static routing network topology" class="project-bg" />
                             <div class="row">
                                 <div class="col-lg-9">
                                     <div class="overview">
@@ -546,7 +553,7 @@
                             </div>
                         </div>
                         <div class="project-details" v-show="projectToView == 'HuffmanFileZipper'">
-                            <div class="project-bg name-tile color">Huffman file zipper</div>
+                            <img src="img/projects/huffman-banner.webp" alt="Class diagram of the Huffman File Zipper" class="project-bg" />
                             <div class="row">
                                 <div class="col-lg-9">
                                     <div class="overview">
@@ -1905,6 +1912,9 @@ p.visit-github {
             width: auto;
             object-fit: cover;
             transition: 0.2s;
+        }
+        .card-img-top.screenshot {
+            object-position: left top;
         }
         .card-img-top.name-tile {
             width: 100%;
