@@ -679,15 +679,20 @@ export default {
     padding-bottom: 1rem;
     .section-title {
         font-weight: bold;
-        @include generateColors("box-shadow", "inset 0 0 0 0");
-        //  box-shadow: inset 0 0 0 0 nth($list: $colors, $n: $i);
+        // The highlight is sized in % so it always covers the whole title.
+        @for $i from 1 through length($colors) {
+            &.color-#{$i} {
+                background-image: linear-gradient(nth($colors, $i), nth($colors, $i));
+            }
+        }
+        background-repeat: no-repeat;
+        background-size: 0% 100%;
         @include generateColorsLighten("color", 5);
         // color: lighten($color: $my-red-color, $amount: 5);
-        transition: color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        transition: color 0.3s ease-in-out, background-size 0.3s ease-in-out;
         width: fit-content;
         &:hover {
-            @include generateColors("box-shadow", "inset 15ch 0 0 0");
-            // box-shadow: inset 15ch 0 0 0 $my-red-color;
+            background-size: 100% 100%;
             color: white;
         }
     }
